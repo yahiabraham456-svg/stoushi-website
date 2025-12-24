@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stoushi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#fff;color:#111}
+header{background:#d41111;color:#fff;padding:50px 20px;text-align:center}
+header img{max-width:220px;margin-bottom:15px}
+section{max-width:900px;margin:50px auto;padding:40px;background:#f9f9f9;border-radius:8px}
+h2{color:#d41111}
+label{display:block;margin-top:18px;font-weight:bold}
+input,textarea,select{width:100%;margin-top:8px;padding:12px;border:1px solid #ddd;border-radius:4px}
+textarea{min-height:120px}
+button{margin-top:25px;background:#d41111;color:#fff;border:none;padding:14px;font-size:16px;cursor:pointer;border-radius:4px}
+button:hover{background:#a80e0e}
+footer{text-align:center;padding:25px;color:#666;font-size:14px}
+.lang-switch button{background:#fff;color:#d41111;border:none;margin:5px;padding:6px 12px;cursor:pointer}
+.rtl{direction:rtl;text-align:right}
+</style>
+</head>
+<body>
+
+<header>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAMgCAIAAABUEpE/AAAQAElEQVR4Aez9CbRt2VWeCa6192nuve++JjqFAilFKyQMiB4kECAEAElEQVR4Aez9CbRt2VWeCa6192nuve++JjqFAilFKyQMiB4kECAEAElEQVR4Aez9CbRt2VWeCa6192nuve++JjqFAilFKyQMiB4kECAEA==" alt="Stoushi Logo">
+<p id="subtitle">Financial structuring & funding strategy</p>
+<div class="lang-switch">
+<button onclick="setLang('en')">EN</button>
+<button onclick="setLang('fr')">FR</button>
+<button onclick="setLang('ar')">AR</button>
+</div>
+</header>
+
+<section id="content">
+<h2 id="title">What We Do</h2>
+<p id="description">We help businesses structure their financial statements and prepare funding strategies.</p>
+</section>
+
+<section id="form-section">
+<h2 id="formTitle">Submit Your Information</h2>
+<form action="mailto:yahya.braham@dauphine.eu" method="post" enctype="multipart/form-data">
+<label id="nameLabel">Full Name</label>
+<input type="text" required>
+<label id="emailLabel">Email</label>
+<input type="email" required>
+<label id="fundingLabel">Funding Type</label>
+<select><option>Equity</option><option>Debt</option></select>
+<label id="numbersLabel">Financial Numbers</label>
+<textarea></textarea>
+<label id="uploadLabel">Upload Financial Statements</label>
+<input type="file">
+<button id="submitBtn">Send</button>
+</form>
+<p id="contactText">Or contact us directly at <strong>yahya.braham@dauphine.eu</strong></p>
+</section>
+
+<footer>© 2025 Stoushi.tn</footer>
+
+<script>
+function setLang(lang){
+const c=document.getElementById("content");
+const f=document.getElementById("form-section");
+c.classList.remove("rtl");f.classList.remove("rtl");
+if(lang==="fr"){
+subtitle.innerText="Structuration financière et stratégie de financement";
+title.innerText="Ce que nous faisons";
+description.innerText="Nous aidons les entreprises à structurer leurs états financiers.";
+formTitle.innerText="Envoyer vos informations";
+nameLabel.innerText="Nom complet";
+emailLabel.innerText="Email";
+fundingLabel.innerText="Type de financement";
+numbersLabel.innerText="Chiffres financiers";
+uploadLabel.innerText="Télécharger les états financiers";
+submitBtn.innerText="Envoyer";
+contactText.innerHTML="Ou contactez-nous à <strong>yahya.braham@dauphine.eu</strong>";
+}
+if(lang==="ar"){
+c.classList.add("rtl");f.classList.add("rtl");
+subtitle.innerText="الهيكلة المالية واستراتيجية التمويل";
+title.innerText="ماذا نقدم";
+description.innerText="نساعد الشركات على إعداد القوائم المالية.";
+formTitle.innerText="إرسال المعلومات";
+nameLabel.innerText="الاسم الكامل";
+emailLabel.innerText="البريد الإلكتروني";
+fundingLabel.innerText="نوع التمويل";
+numbersLabel.innerText="الأرقام المالية";
+uploadLabel.innerText="تحميل القوائم المالية";
+submitBtn.innerText="إرسال";
+contactText.innerHTML="أو تواصل معنا على <strong>yahya.braham@dauphine.eu</strong>";
+}
+if(lang==="en"){
+subtitle.innerText="Financial structuring & funding strategy";
+title.innerText="What We Do";
+description.innerText="We help businesses structure their financial statements.";
+formTitle.innerText="Submit Your Information";
+nameLabel.innerText="Full Name";
+emailLabel.innerText="Email";
+fundingLabel.innerText="Funding Type";
+numbersLabel.innerText="Financial Numbers";
+uploadLabel.innerText="Upload Financial Statements";
+submitBtn.innerText="Send";
+contactText.innerHTML="Or contact us directly at <strong>yahya.braham@dauphine.eu</strong>";
+}}
+</script>
+
+</body>
+</html>
